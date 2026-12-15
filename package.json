@@ -1,0 +1,28 @@
+{
+  "name": "loop-agent-poc",
+  "version": "1.0.0",
+  "description": "Loop engineering POC: a self-running agent that triages stuck captures",
+  "main": "index.js",
+  "scripts": {
+    "loop": "tsx src/loop/runner.ts",
+    "loop:offline": "tsx src/loop/runner.ts --offline",
+    "mcp": "tsx src/mcp/stdio.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.4.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  },
+  "type": "module"
+}
